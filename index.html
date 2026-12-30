@@ -1,0 +1,443 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abeni (Abenezer Bekele Wangore) — Visual Designer, Brand Identity &amp; AI Design Evaluator</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            base: '#0f1115',
+            surface: '#171a21',
+            borderSubtle: '#262b36',
+            accent: '#f59e0b',
+            accentHover: '#d97706',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #0f1115;
+      color: #f3f4f6;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+    }
+    .hero-glow {
+      background: radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.14) 0%, rgba(15, 17, 21, 0) 65%);
+    }
+    .case-card {
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .case-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(245, 158, 11, 0.45);
+    }
+  </style>
+</head>
+<body class="bg-base text-gray-100 antialiased selection:bg-accent/30 selection:text-amber-200">
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-50 border-b border-borderSubtle/80 bg-base/85 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+      <a href="#" class="flex items-center gap-2.5 font-bold tracking-tight text-white">
+        <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-accent/15 text-sm font-extrabold text-accent ring-1 ring-accent/30">A</span>
+        <span class="text-base sm:text-lg">Abeni<span class="text-accent">.</span></span>
+      </a>
+      <nav class="hidden items-center gap-6 text-sm font-medium text-gray-400 sm:flex">
+        <a href="#methodology" class="transition hover:text-white">Methodology</a>
+        <a href="#work" class="transition hover:text-white">Selected Work</a>
+        <a href="#audit" class="transition hover:text-white">AI Audit</a>
+        <a href="#capabilities" class="transition hover:text-white">Capabilities</a>
+        <a href="#contact" class="rounded-lg bg-accent px-4 py-2 font-semibold text-base transition hover:bg-accentHover">Contact</a>
+      </nav>
+      <a href="#contact" class="rounded-lg bg-accent px-3.5 py-2 text-xs font-semibold text-base transition hover:bg-accentHover sm:hidden">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero-glow border-b border-borderSubtle/60 px-4 pb-20 pt-16 sm:px-6 sm:pb-24 sm:pt-24 lg:px-8">
+      <div class="mx-auto max-w-4xl text-center">
+        <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-borderSubtle bg-surface px-4 py-1.5 text-xs font-medium text-gray-300 sm:text-sm">
+          <span class="h-2 w-2 rounded-full bg-accent animate-pulse"></span>
+          Hosanna, Ethiopia &bull; Available for Remote Contracts
+        </div>
+
+        <h1 class="text-3xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+          Abeni — Visual Designer &amp; <span class="text-accent">AI Design Evaluator</span>
+        </h1>
+        <p class="mt-3 text-sm font-medium tracking-wide text-gray-400 sm:text-base">
+          Abenezer Bekele Wangore &bull; Brand Identity &amp; Visual Systems
+        </p>
+
+        <p class="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-gray-400 sm:text-lg">
+          Designing mobile-first brand systems, high-contrast campaign graphics, and structured <span class="text-gray-200">AI-generated design critiques</span> that separate intentional human art direction from automated outputs.
+        </p>
+
+        <div class="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
+          <a href="#work" class="w-full rounded-xl bg-accent px-6 py-3.5 text-sm font-bold text-base shadow-lg shadow-accent/15 transition hover:bg-accentHover sm:w-auto">
+            Explore Selected Work
+          </a>
+          <a href="#methodology" class="w-full rounded-xl border border-borderSubtle bg-surface px-6 py-3.5 text-sm font-semibold text-gray-200 transition hover:border-gray-500 hover:text-white sm:w-auto">
+            View Design Methodology
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Core Design & Evaluation Methodology -->
+    <section id="methodology" class="border-b border-borderSubtle/60 px-4 py-20 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-6xl">
+        <div class="mb-12 max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-accent">How I Work &amp; Evaluate</span>
+          <h2 class="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+            Three Core Design Methodology Habits
+          </h2>
+          <p class="mt-3 text-sm leading-relaxed text-gray-400 sm:text-base">
+            Every design brief and AI evaluation follows three strict, repeatable habits that keep visual choices purposeful and grounded in communication goals.
+          </p>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-3">
+          <!-- Habit 01 -->
+          <div class="rounded-2xl border border-borderSubtle bg-surface p-6 transition hover:border-accent/40 sm:p-7">
+            <div class="mb-5 flex items-center justify-between">
+              <span class="text-3xl font-extrabold text-accent">01</span>
+              <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-accent/10 text-accent ring-1 ring-accent/25">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 7.125L18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Picture Descriptions First</h3>
+            <p class="mt-3 text-sm leading-relaxed text-gray-400">
+              Writing clear picture descriptions before looking for images. Defining exactly what the visual must communicate, who it speaks to, and why it belongs before opening any stock library or generator.
+            </p>
+          </div>
+
+          <!-- Habit 02 -->
+          <div class="rounded-2xl border border-borderSubtle bg-surface p-6 transition hover:border-accent/40 sm:p-7">
+            <div class="mb-5 flex items-center justify-between">
+              <span class="text-3xl font-extrabold text-accent">02</span>
+              <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-accent/10 text-accent ring-1 ring-accent/25">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Organize References by Problem</h3>
+            <p class="mt-3 text-sm leading-relaxed text-gray-400">
+              Organizing references by the specific design problems they solve—such as mobile legibility, typographic hierarchy, or dense copy balance—rather than superficial visual styles or passing trends.
+            </p>
+          </div>
+
+          <!-- Habit 03 -->
+          <div class="rounded-2xl border border-borderSubtle bg-surface p-6 transition hover:border-accent/40 sm:p-7">
+            <div class="mb-5 flex items-center justify-between">
+              <span class="text-3xl font-extrabold text-accent">03</span>
+              <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-accent/10 text-accent ring-1 ring-accent/25">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Set a Stopping Rule First</h3>
+            <p class="mt-3 text-sm leading-relaxed text-gray-400">
+              Setting an explicit stopping rule before starting each design—clear pass/fail criteria for brief alignment, contrast, and spacing—so iterations stay decisive and free of endless over-polishing.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Selected Work / Interactive Case Studies -->
+    <section id="work" class="border-b border-borderSubtle/60 px-4 py-20 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-6xl">
+        <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-accent">Portfolio</span>
+            <h2 class="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+              Selected Work &amp; Case Studies
+            </h2>
+          </div>
+
+          <!-- Interactive Filter Tabs -->
+          <div id="filter-tabs" class="flex flex-wrap gap-2">
+            <button data-filter="all" class="filter-btn rounded-xl bg-accent px-4 py-2 text-xs font-bold text-base transition sm:text-sm">
+              All
+            </button>
+            <button data-filter="brand" class="filter-btn rounded-xl border border-borderSubtle bg-surface px-4 py-2 text-xs font-semibold text-gray-300 transition hover:border-gray-500 hover:text-white sm:text-sm">
+              Brand Identity
+            </button>
+            <button data-filter="campaign" class="filter-btn rounded-xl border border-borderSubtle bg-surface px-4 py-2 text-xs font-semibold text-gray-300 transition hover:border-gray-500 hover:text-white sm:text-sm">
+              Campaign &amp; Social
+            </button>
+            <button data-filter="critique" class="filter-btn rounded-xl border border-borderSubtle bg-surface px-4 py-2 text-xs font-semibold text-gray-300 transition hover:border-gray-500 hover:text-white sm:text-sm">
+              AI Critique
+            </button>
+          </div>
+        </div>
+
+        <!-- Case Studies Grid -->
+        <div class="mt-10 grid gap-6 md:grid-cols-2">
+          <!-- Case Study 1 -->
+          <article data-category="brand" class="case-card flex flex-col justify-between rounded-2xl border border-borderSubtle bg-surface p-6 sm:p-7">
+            <div>
+              <div class="mb-4 flex items-center justify-between">
+                <span class="rounded-full bg-accent/15 px-3 py-1 text-xs font-semibold text-accent">Brand Identity</span>
+                <span class="text-xs font-medium text-gray-500">Visual Systems</span>
+              </div>
+              <div class="mb-5 flex h-36 items-center justify-center rounded-xl border border-borderSubtle bg-gradient-to-br from-[#1c2029] via-[#13161d] to-[#231b0e] p-4">
+                <div class="text-center">
+                  <div class="mx-auto mb-2 flex h-11 w-11 items-center justify-center rounded-full border border-accent/50 bg-accent/10 text-lg font-extrabold text-accent">CM</div>
+                  <p class="text-xs font-bold tracking-[0.2em] text-amber-400">CRYPTO MINT &bull; APEX</p>
+                </div>
+              </div>
+              <h3 class="text-xl font-bold text-white">Crypto Mint Global &amp; APEX CRYPTO</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-gray-400">
+                Complete brand identity and visual systems for digital communities—featuring custom emblems, cohesive dark/gold color rules, and mobile-readable announcement templates built for fast scanning.
+              </p>
+            </div>
+            <div class="mt-5 flex flex-wrap gap-2 border-t border-borderSubtle pt-4 text-xs text-gray-400">
+              <span class="rounded-md bg-base px-2.5 py-1">Custom Emblems</span>
+              <span class="rounded-md bg-base px-2.5 py-1">Dark/Gold System</span>
+              <span class="rounded-md bg-base px-2.5 py-1">Community Templates</span>
+            </div>
+          </article>
+
+          <!-- Case Study 2 -->
+          <article data-category="campaign" class="case-card flex flex-col justify-between rounded-2xl border border-borderSubtle bg-surface p-6 sm:p-7">
+            <div>
+              <div class="mb-4 flex items-center justify-between">
+                <span class="rounded-full bg-amber-500/15 px-3 py-1 text-xs font-semibold text-amber-400">Campaign &amp; Social</span>
+                <span class="text-xs font-medium text-gray-500">Mobile Typography</span>
+              </div>
+              <div class="mb-5 flex h-36 items-center justify-center rounded-xl border border-borderSubtle bg-gradient-to-br from-[#121926] via-[#171a21] to-[#201c16] p-4">
+                <div class="text-left">
+                  <span class="text-[10px] font-bold uppercase tracking-widest text-accent">Campaign Series</span>
+                  <p class="mt-1 text-lg font-extrabold leading-tight text-white">EthioTech &amp; YU<br/><span class="text-gray-400">High-Contrast Social Feed</span></p>
+                </div>
+              </div>
+              <h3 class="text-xl font-bold text-white">EthioTech_Cryptos &amp; YU TECH AND CRYPTO</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-gray-400">
+                High-contrast promotional banners and structured typography layouts optimized for small mobile screens, delivering crisp legibility and clear call-to-action hierarchy.
+              </p>
+            </div>
+            <div class="mt-5 flex flex-wrap gap-2 border-t border-borderSubtle pt-4 text-xs text-gray-400">
+              <span class="rounded-md bg-base px-2.5 py-1">Promo Banners</span>
+              <span class="rounded-md bg-base px-2.5 py-1">Hierarchy Systems</span>
+              <span class="rounded-md bg-base px-2.5 py-1">Mobile-First</span>
+            </div>
+          </article>
+
+          <!-- Case Study 3 -->
+          <article data-category="campaign" class="case-card flex flex-col justify-between rounded-2xl border border-borderSubtle bg-surface p-6 sm:p-7">
+            <div>
+              <div class="mb-4 flex items-center justify-between">
+                <span class="rounded-full bg-amber-500/15 px-3 py-1 text-xs font-semibold text-amber-400">Campaign &amp; Social</span>
+                <span class="text-xs font-medium text-gray-500">Media Literacy</span>
+              </div>
+              <div class="mb-5 flex h-36 items-center justify-center rounded-xl border border-borderSubtle bg-gradient-to-br from-[#101827] via-[#171a21] to-[#1a221d] p-4">
+                <div class="flex items-center gap-3">
+                  <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-accent/15 text-accent ring-1 ring-accent/30">
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-sm font-bold text-white">CivicShield Youth</p>
+                    <p class="text-xs text-gray-400">Spot AI Misinformation</p>
+                  </div>
+                </div>
+              </div>
+              <h3 class="text-xl font-bold text-white">CivicShield Youth</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-gray-400">
+                Mobile-friendly visual guides and short-form video graphics designed to help youth identify AI-generated misinformation using clear contrast, bite-sized steps, and bilingual messaging.
+              </p>
+            </div>
+            <div class="mt-5 flex flex-wrap gap-2 border-t border-borderSubtle pt-4 text-xs text-gray-400">
+              <span class="rounded-md bg-base px-2.5 py-1">Visual Guides</span>
+              <span class="rounded-md bg-base px-2.5 py-1">Short-Form Video</span>
+              <span class="rounded-md bg-base px-2.5 py-1">EN–AM Localization</span>
+            </div>
+          </article>
+
+          <!-- Case Study 4 -->
+          <article data-category="critique" class="case-card flex flex-col justify-between rounded-2xl border border-accent/35 bg-surface p-6 sm:p-7">
+            <div>
+              <div class="mb-4 flex items-center justify-between">
+                <span class="rounded-full bg-accent/20 px-3 py-1 text-xs font-bold text-accent">AI Critique</span>
+                <span class="text-xs font-medium text-gray-400">Evaluation Rubric</span>
+              </div>
+              <div class="mb-5 flex h-36 flex-col justify-center rounded-xl border border-borderSubtle bg-base p-4 text-xs">
+                <div class="mb-2 flex items-center justify-between">
+                  <span class="font-semibold text-gray-400">Brief Fidelity Check</span>
+                  <span class="rounded bg-accent/15 px-2 py-0.5 font-bold text-accent">Human vs. AI</span>
+                </div>
+                <div class="space-y-1.5 text-gray-300">
+                  <div class="flex justify-between"><span>Hierarchy &amp; Scan Path</span><span class="text-emerald-400">Verified</span></div>
+                  <div class="flex justify-between"><span>Intentional Negative Space</span><span class="text-amber-400">Flagged on AI</span></div>
+                  <div class="flex justify-between"><span>Stopping Rule Compliance</span><span class="text-emerald-400">Pass</span></div>
+                </div>
+              </div>
+              <h3 class="text-xl font-bold text-white">AI-Generated Design Critique Framework</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-gray-400">
+                Structured rubric comparing automated AI layouts against human-directed execution—documenting failures in typography scale, spacing discipline, contrast ratios, and message alignment.
+              </p>
+            </div>
+            <div class="mt-5 flex flex-wrap gap-2 border-t border-borderSubtle pt-4 text-xs text-gray-400">
+              <span class="rounded-md bg-base px-2.5 py-1">AI Output Auditing</span>
+              <span class="rounded-md bg-base px-2.5 py-1">Typography Rubric</span>
+              <span class="rounded-md bg-base px-2.5 py-1">Brief Alignment</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Human vs. AI Design Audit Breakdown -->
+    <section id="audit" class="border-b border-borderSubtle/60 px-4 py-20 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-6xl">
+        <div class="mb-10 max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-accent">Evaluation Lens</span>
+          <h2 class="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+            Human vs. AI Design Audit Breakdown
+          </h2>
+          <p class="mt-3 text-sm leading-relaxed text-gray-400 sm:text-base">
+            How I systematically evaluate automated design assets against intentional, brief-driven human execution.
+          </p>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2">
+          <!-- AI Column -->
+          <div class="rounded-2xl border border-red-500/25 bg-surface p-6 sm:p-7">
+            <div class="mb-4 flex items-center gap-2.5">
+              <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-red-500/15 text-sm font-bold text-red-400">AI</span>
+              <h3 class="text-lg font-bold text-white">Typical AI-Generated Output</h3>
+            </div>
+            <ul class="space-y-3 text-sm text-gray-400">
+              <li class="flex items-start gap-2.5"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-red-400"></span><span><strong class="text-gray-200">Flat visual hierarchy:</strong> Competing headlines, decorative badges, and weak scan paths.</span></li>
+              <li class="flex items-start gap-2.5"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-red-400"></span><span><strong class="text-gray-200">Style over problem:</strong> Generic trending aesthetics copied without solving the brief’s communication issue.</span></li>
+              <li class="flex items-start gap-2.5"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-red-400"></span><span><strong class="text-gray-200">Inconsistent spacing:</strong> Crowded margins, uneven line-height, and poor mobile legibility.</span></li>
+              <li class="flex items-start gap-2.5"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-red-400"></span><span><strong class="text-gray-200">No stopping rule:</strong> Unnecessary visual noise added instead of editing down to essentials.</span></li>
+            </ul>
+          </div>
+
+          <!-- Human Column -->
+          <div class="rounded-2xl border border-emerald-500/25 bg-surface p-6 sm:p-7">
+            <div class="mb-4 flex items-center gap-2.5">
+              <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-500/15 text-sm font-bold text-emerald-400">H</span>
+              <h3 class="text-lg font-bold text-white">Human-Directed Execution</h3>
+            </div>
+            <ul class="space-y-3 text-sm text-gray-400">
+              <li class="flex items-start gap-2.5"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400"></span><span><strong class="text-gray-200">Clear narrative flow:</strong> Headline &rarr; supporting insight &rarr; single decisive call to action.</span></li>
+              <li class="flex items-start gap-2.5"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400"></span><span><strong class="text-gray-200">Problem-first decisions:</strong> Visual intent written as picture descriptions before choosing assets.</span></li>
+              <li class="flex items-start gap-2.5"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400"></span><span><strong class="text-gray-200">Disciplined typography:</strong> Intentional font pairing, contrast ratios, and mobile-first breathing room.</span></li>
+              <li class="flex items-start gap-2.5"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400"></span><span><strong class="text-gray-200">Defined completion:</strong> Stops at brief fidelity and clarity rather than over-decorating.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Capabilities -->
+    <section id="capabilities" class="border-b border-borderSubtle/60 px-4 py-20 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-6xl">
+        <div class="mb-8">
+          <span class="text-xs font-bold uppercase tracking-widest text-accent">Stack &amp; Skills</span>
+          <h2 class="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+            Capabilities &amp; Tools
+          </h2>
+        </div>
+
+        <div class="flex flex-wrap gap-3">
+          <span class="rounded-xl border border-borderSubtle bg-surface px-4 py-2.5 text-sm font-medium text-gray-200 transition hover:border-accent/50">Brand Identity Systems</span>
+          <span class="rounded-xl border border-borderSubtle bg-surface px-4 py-2.5 text-sm font-medium text-gray-200 transition hover:border-accent/50">Typography &amp; Layout</span>
+          <span class="rounded-xl border border-borderSubtle bg-surface px-4 py-2.5 text-sm font-medium text-gray-200 transition hover:border-accent/50">Campaign &amp; Social Graphics</span>
+          <span class="rounded-xl border border-borderSubtle bg-surface px-4 py-2.5 text-sm font-medium text-gray-200 transition hover:border-accent/50">Canva</span>
+          <span class="rounded-xl border border-borderSubtle bg-surface px-4 py-2.5 text-sm font-medium text-gray-200 transition hover:border-accent/50">CapCut</span>
+          <span class="rounded-xl border border-borderSubtle bg-surface px-4 py-2.5 text-sm font-medium text-gray-200 transition hover:border-accent/50">Short-Form Motion Concepts</span>
+          <span class="rounded-xl border border-borderSubtle bg-surface px-4 py-2.5 text-sm font-medium text-gray-200 transition hover:border-accent/50">English–Amharic Localization</span>
+          <span class="rounded-xl border border-accent/35 bg-accent/10 px-4 py-2.5 text-sm font-semibold text-amber-300 transition hover:border-accent">AI-Generated Design Auditing</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact -->
+    <section id="contact" class="px-4 py-20 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-4xl">
+        <div class="rounded-3xl border border-borderSubtle bg-surface p-8 text-center sm:p-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-accent">Contact</span>
+          <h2 class="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+            Let's work together.
+          </h2>
+          <p class="mx-auto mt-3 max-w-xl text-sm text-gray-400 sm:text-base">
+            Available for remote visual design contracts, brand identity systems, and AI-generated design evaluation projects.
+          </p>
+
+          <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
+            <div class="flex w-full items-center justify-center gap-2 rounded-xl border border-borderSubtle bg-base px-5 py-3 text-sm font-medium text-gray-200 sm:w-auto">
+              <span class="text-accent">Name:</span>
+              <span>Abenezer Bekele Wangore</span>
+            </div>
+            <div class="flex w-full items-center justify-center gap-2 rounded-xl border border-borderSubtle bg-base px-5 py-3 text-sm font-medium text-gray-200 sm:w-auto">
+              <span class="text-accent">LinkedIn:</span>
+              <span>Abeni</span>
+            </div>
+            <div class="flex w-full items-center justify-center gap-2 rounded-xl border border-borderSubtle bg-base px-5 py-3 text-sm font-medium text-gray-200 sm:w-auto">
+              <span class="text-accent">Location:</span>
+              <span>Hosanna, Ethiopia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-borderSubtle/60 px-4 py-8 text-center text-xs text-gray-500">
+    &copy; 2026 Abeni (Abenezer Bekele Wangore) &bull; Hosanna, Ethiopia
+  </footer>
+
+  <!-- Interactive Case Study Filtering -->
+  <script>
+    (function () {
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const cards = document.querySelectorAll('.case-card');
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+
+          filterButtons.forEach((b) => {
+            b.classList.remove('bg-accent', 'text-base', 'font-bold');
+            b.classList.add('border', 'border-borderSubtle', 'bg-surface', 'text-gray-300', 'font-semibold');
+          });
+          btn.classList.add('bg-accent', 'text-base', 'font-bold');
+          btn.classList.remove('border', 'border-borderSubtle', 'bg-surface', 'text-gray-300', 'font-semibold');
+
+          cards.forEach((card) => {
+            const category = card.getAttribute('data-category');
+            card.style.display = (filter === 'all' || category === filter) ? 'flex' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
+```
